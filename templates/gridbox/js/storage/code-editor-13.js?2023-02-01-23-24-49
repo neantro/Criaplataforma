@@ -1,0 +1,30 @@
+$(window).on('load', function() {
+  $('.apoiadores .ba-blog-post-image').each(function() {
+    var content = $(this).find('img').attr('alt');
+    $(this).attr('title', '');
+    $(this).attr('data-title', content);
+  });
+});
+
+$(function() {
+  var r = 0, f = 0, a = 0;
+  // Verifica se algum realizador foi informado
+  $('.realizador-info').each(function() {
+    r += $(this).find('.ba-item-image-field').length;
+    r += $(this).find('.ba-item-field').length;
+  });
+  // Verifica se algum fornecedor foi informado
+  $('.fornecedor-info').each(function() {
+    f += $(this).find('.ba-item-image-field').length;
+    f += $(this).find('.ba-item-field').length;
+  });
+  // Verifica se algum facilitador foi informado
+  $('.facilitador-info').each(function() {
+    a += $(this).find('.ba-item-image-field').length;
+    a += $(this).find('.ba-item-field').length;
+  });
+  // Oculta o header, caso nenhum realizador/fornecedor seja informado
+  if(r == 0) $('.realizador-header').hide();
+  if(f == 0) $('.fornecedor-header').hide();
+  if(a == 0) $('.facilitador-header').hide();
+});

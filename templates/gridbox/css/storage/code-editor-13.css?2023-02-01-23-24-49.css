@@ -1,0 +1,362 @@
+/*GERAL*/
+
+/*Responsividade na Tabela*/
+table {
+  word-break: normal;
+}
+/* Scroll horizontal no container*/
+.com_rsticketspro.tickets form#adminForm {
+  overflow-x: auto;
+}
+
+/* TEMA  ###############*/
+
+.btn-teste {
+  border: 4px solid; 
+}
+
+.base:not(.com_gridbox) .body {
+  padding: var(--base-content-padding) 0!important;
+  background-color: var(--bg-secondary)!important;
+  margin: 0!important;
+}
+
+#system-message > .alert {
+  margin-bottom: 0!important;
+}
+
+.base .form-label {
+  font-size: 14px;
+  line-height: 17px;
+  letter-spacing: 0;
+  font-weight: 600;
+}
+
+/*Joomla's module bresdcrumb*/
+.mod-breadcrumbs__wrapper {
+    margin-top: -45px;
+    font-size: 12px;
+    text-transform: uppercase!important;
+}
+.base .mod-breadcrumbs__wrapper ol:not([type]) li:before {
+	content: ''!important;
+}
+
+/* PAGES ###############*/
+
+/*=> HOME*/
+
+/*==> INFORMATIVOS*/
+
+@media (max-width: 767px) {
+  /* Inverte a posição do nome da categoria no mobile */
+  .home-list-news > div:nth-of-type(3) {
+    order: -1;
+	}
+}
+
+.icone-apcef .ba-icon-wrapper {
+  transform: rotate(30deg);
+}
+
+/*==> APRESENTAÇÃO
+.galeria-apcef .nav.nav-tabs > li.active {
+  background-color: var(--color-3);
+  border-radius: 9px 9px 0 0;
+}
+*/
+
+/*SETORES*/
+.setores .intro-post-wrapper.fullscreen-post .ba-author-avatar,
+.setores .intro-post-wrapper.fullscreen-post .ba-blog-post-rating-count {
+	display: none;
+}
+
+/*=> Rede de Apoio*/
+.apoiadores .ba-blog-post-image {
+  margin: 10px auto!important;
+}
+.apoiadores .ba-blog-post-image a {
+  background-position: center!important;
+  background-size: contain!important;
+}
+.carousel-rede-apoio .ba-slideshow-img {
+  background-size: contain!important;
+}
+.carousel-rede-apoio .ba-slideset-nav .slideset-btn-prev {
+  left: -75px;
+}
+.carousel-rede-apoio .ba-slideset-nav .slideset-btn-next {
+  right: -75px;
+}
+@media (max-width: 767px) {
+  .carousel-rede-apoio .ba-slideset-nav .slideset-btn-prev {
+    left: -25px;
+  }
+  .carousel-rede-apoio .ba-slideset-nav .slideset-btn-next {
+    right: -25px;
+  }
+}
+
+/*=> TOOLTIP*/
+.apoiadores .ba-blog-post,
+.apoiadores .ba-blog-post-content,
+.apoiadores .ba-blog-post-image {
+    overflow: visible!important;
+}
+.apoiadores .ba-blog-post-content {
+    display: none!important;
+}
+
+.apoiadores .ba-blog-post-image {
+    position: relative;
+}
+
+.apoiadores .ba-blog-post-image::before,
+.apoiadores .ba-blog-post-image::after {
+    transform: translate3d(0, 0, 0);
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    will-change: transform;
+    opacity: 0;
+    pointer-events: none;
+    transition: all var(--microtip-transition-duration, .18s) var(--microtip-transition-easing, ease-in-out) var(--microtip-transition-delay, 0s);
+    position: absolute;
+    box-sizing: border-box;
+    z-index: 10;
+    transform-origin: top;
+}
+
+.apoiadores .ba-blog-post-image::before {
+    background-size: 100% auto !important;
+    content: "";
+}
+
+.apoiadores .ba-blog-post-image::after {
+    background: rgba(17, 17, 17, .9);
+    border-radius: 4px;
+    color: #ffffff;
+    content: attr(data-title);
+    font-size: var(--microtip-font-size, 13px);
+    font-weight: var(--microtip-font-weight, normal);
+    text-transform: var(--microtip-text-transform, none);
+    padding: .5em 1em;
+    white-space: nowrap;
+    box-sizing: content-box;
+}
+
+.apoiadores .ba-blog-post-image:hover::before,
+.apoiadores .ba-blog-post-image:hover::after,
+.apoiadores .ba-blog-post-image:focus::before,
+.apoiadores .ba-blog-post-image:focus::after {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.apoiadores .ba-blog-post-image::before {
+    background: url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2236px%22%20height%3D%2212px%22%3E%3Cpath%20fill%3D%22rgba%2817,%2017,%2017,%200.9%29%22%20transform%3D%22rotate%280%29%22%20d%3D%22M2.658,0.000%20C-13.615,0.000%2050.938,0.000%2034.662,0.000%20C28.662,0.000%2023.035,12.002%2018.660,12.002%20C14.285,12.002%208.594,0.000%202.658,0.000%20Z%22/%3E%3C/svg%3E") no-repeat;
+    height: 6px;
+    width: 18px;
+    margin-bottom: 5px;
+}
+
+.apoiadores .ba-blog-post-image::after {
+    margin-bottom: 11px;
+}
+
+.apoiadores .ba-blog-post-image::before {
+    transform: translate3d(-50%, 0, 0);
+    bottom: 100%;
+    left: 50%;
+}
+
+.apoiadores .ba-blog-post-image:hover::before {
+    transform: translate3d(-50%, -5px, 0);
+}
+
+.apoiadores .ba-blog-post-image::after {
+    transform: translate3d(-50%, 0, 0);
+    bottom: 100%;
+    left: 50%;
+}
+
+.apoiadores .ba-blog-post-image:hover::after {
+    transform: translate3d(-50%, -5px, 0);
+}
+
+/*Mentorias e Consultorias*/
+#item-16558236670 .ba-blog-post-content {
+  overflow: visible;
+}
+#item-16558236670 span.ba-blog-post-category {
+    display: inline-block;
+    background-color: var(--primary);
+    padding: 2px 10px;
+    border-radius: 20px;
+    line-height: 1;
+    margin-top: -12px;
+    box-shadow: 1px 1px 4px rgb(0 0 0 / 30%);
+}
+
+/* ZERO APP */
+/*=> Esconde label dos posts recentes*/
+.zero-hide-label .ba-blog-post-fields .ba-blog-post-field-title {
+	display: none!important;
+}
+.zero-hide-label .ba-blog-post-fields .ba-blog-post-field-value {
+	text-align: left;
+}
+@media (max-width: 767px) {
+  .zero-hide-label .ba-blog-post-fields .ba-blog-post-field-value {
+      text-align: center!important;
+  }
+}
+.ba-item-fields-filter .ba-selected-filter-values {
+    line-height: 16px!important;
+    padding: 8px 8px 8px 15px!important;
+    white-space: normal!important;
+}
+
+/*SERVIÇOS*/
+.event-join-status {
+ background-color: #f00;
+  opacity: .8;
+  color: #fff!important;
+  padding: 20px 50px;
+  border-radius: 9px
+}
+.event-join-status .ba-field-content {
+  color: #fff!important;
+}
+
+.group-field-info .ba-field-label{
+    display: none!important;
+}
+.group-field-info .ba-field-group-wrapper > .ba-field-wrapper .ba-field-label:not(.empty-content) + .ba-field-content {
+    font-size: 16px!important;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+/*CADASTRO*/
+/*
+#member-registration {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-primary);
+  box-shadow: 1px 1px 10px rgb(0 0 0 / 10%);
+  margin: 50px 0!important;
+  padding: 30px;
+  border-radius: 9px;
+}
+*/
+#member-registration legend {
+  margin: 0;
+  padding: 0;
+  color: var(--accent);
+  font-size: 21px;
+}
+#member-registration div + legend {
+  display: none;
+}
+#member-registration legend + .control-group {
+    margin-top: 0;
+}
+#member-registration #jform_spacer-lbl {
+  font-size: 11px;
+  text-transform: uppercase;
+  color: var(--subtitle);
+  font-weight: 600;
+}
+#member-registration strong.red,
+.control-label .star {
+  color: var(--color-4);
+}
+.control-label {
+  font-size: 12px;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+.control-group .form-text {
+    letter-spacing: 0;
+    font-size: 12px;
+}
+div#jform\[password1\]-rules {
+  font-size: 12px!important;
+  letter-spacing: 0;
+}
+#member-registration .alert {
+ margin-top: 25px; 
+}
+/*=> Edit Profile*/
+#member-profile .controls {
+  
+}
+/*=> Login*/
+body.com_users.login .com-users-login > form {
+    background-color: var(--bg-primary);
+    box-shadow: 2px 2px 4px rgb(0 0 0 / 10%);
+}
+
+/*Comentários*/
+.ba-leave-review-wrapper {
+    text-align: center;
+}
+@media (max-width: 1199px) {
+	#ba-notification {
+    		right: 50%!important;
+    		transform: translateX(50%);
+	}
+}
+
+/*FORMS*/
+
+.ba-input-label-wrapper {
+    margin-bottom: 8px!important;
+    display: inline-block;
+}
+
+/*TICKETS*/
+body.com_rsticketspro,
+body.com_rsticketspro ul,
+body.com_rsticketspro ol,
+body.com_rsticketspro table {
+    font-size: 14px;
+    letter-spacing: 0;
+}
+.com-rsticketspro-submit-ticket {
+    max-width: 680px;
+    margin: auto;
+    background-color: var(--bg-primary);
+    border-radius: 9px;
+    padding: 25px;
+    box-shadow: 0 0 8px rgb(0 0 0 / 10%);
+}
+.com-rsticketspro-submit-ticket .controls {
+    margin: 0!important;
+}
+.com-rsticketspro-submit-ticket .rst_captcha_container .controls,
+.rst_files_container .controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.rst_files_container .controls #ticket_files {
+    flex: auto 1 1;
+    width: auto;
+}
+.rst_files_container .controls #ticket_files-desc {
+    display: none;
+}
+.rst_files_container .controls .rst_file_block {
+    margin-bottom: 10px!important;
+}
+body.com_rsticketspro.ticket h3 {
+	font-size: 20px;
+  margin: 0;
+}
+body.com_rsticketspro.ticket h4 {
+	font-size: 18px;
+  margin: 0;
+}
